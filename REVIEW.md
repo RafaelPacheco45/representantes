@@ -18,3 +18,24 @@
 - Nome digitado e idade são validados no navegador; validação/persistência no servidor deve ser avaliada separadamente.
 - Não houve avaliação jurídica do contrato nem confirmação de conversão comercial/pagamento real.
 - Commit e PR não comprovam implantação em produção.
+
+
+## Nova experiência da rede comercial — 21/12/2026
+
+- Identidade original preservada: fundo preto, azul #1a6bff, logo e banner AutoZap.
+- Página inicial responsiva com GSAP/ScrollTrigger 3.15.1 locais, órbitas,
+  cartões flutuantes, animações de rolagem e respeito a movimento reduzido.
+- Academia original completa disponível sem CDN de fontes ou rastreamento.
+- Cadastro, contrato, login, foto, indicações, bridge, comissões e PIX mantêm
+  os endpoints e payloads originais. A chave de sessão autozap_token é preservada.
+- Adicionados correção da assinatura, recarga do contrato, saída da conta,
+  atualização do painel, download do QR e mensagens de falha sem saldo fictício.
+- Arquivos JS/CSS versionados na entrada para evitar mistura com assets anteriores.
+
+Validação antes da publicação: npm run check (15 testes), sintaxe dos scripts,
+Chromium com GSAP, fontes e logo locais, quatro larguras (360–1440), Academia,
+contrato real pela API e restauração/logout da sessão com respostas isoladas.
+Nenhuma conta, indicação, venda ou transação oficial foi criada nos testes.
+Login com conta real e pagamento real não foram executados.
+
+Base anterior para reversão: 8181c510d430b38c56aae375e4aa06b2f1f8dcab.

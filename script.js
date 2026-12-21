@@ -1,6 +1,7 @@
 // ─── CONFIGURAÇÃO ────────────────────────────────────────────────────────────
 
-const API_BASE         = "https://aip.autozap.log.br/api/representatives";
+const AUTH_STORAGE_KEY = window.AUTOZAP_AUTH_STORAGE_KEY || "autozap_token";
+const API_BASE = window.AUTOZAP_API_BASE || "https://aip.autozap.log.br/api/representatives";
 const BASE_AUTOZAP_URL = "https://autozap.log.br/comprar.html";
 const BRIDGE_URL       = "https://aip.autozap.log.br/api/bridge";
 
@@ -54,9 +55,10 @@ const api = {
         method: options.method || "GET",
         headers,
         body: options.body,
+        signal: AbortSignal.timeout(20000),
       });
     } catch (error) {
-      throw new ApiError("Falha de rede ao acessar a API.", 0, null, path);
+      throw new ApiError("Não foi possível acessar a plataforma. Confira sua conexão e tente novamente.", 0, null, path);
     }
 
     const payload = await response.json().catch(() => null);
@@ -181,12 +183,14 @@ function hideAll() {
 }
 
 function goTo(screenId) {
+  document.body.dataset.screen = screenId;
   hideAll();
   document.getElementById(screenId).classList.remove("hidden");
   window.scrollTo({ top: 0, behavior: "smooth" });
   if (screenId === "trainingScreen")  renderTrainingCard();
   if (screenId === "registerScreen")  loadContract();
   if (screenId === "dashboardScreen") renderDashboard();
+  window.dispatchEvent(new CustomEvent("autozap:screen", { detail: screenId }));
 }
 
 // ─── FOTO ────────────────────────────────────────────────────────────────────
@@ -225,7 +229,7 @@ async function doLogin() {
 
     if (res && res.token) {
       authToken = res.token;
-      localStorage.setItem("autozap_token", res.token);
+      localStorage.setItem(AUTH_STORAGE_KEY, res.token);
       representative = {
         name:         res.name,
         city:         res.city,
@@ -310,7 +314,7 @@ async function saveRepresentative() {
 
     if (registration.token) {
       authToken = registration.token;
-      localStorage.setItem("autozap_token", registration.token);
+      localStorage.setItem(AUTH_STORAGE_KEY, registration.token);
     }
 
     const acceptance = await api.post("/contract/accept", {
@@ -549,6 +553,7 @@ async function renderDashboard() {
 // ─── TABS ────────────────────────────────────────────────────────────────────
 
 function switchTab(tabId) {
+  if (tabId === "academia") { const frame = document.getElementById("academiaFrame"); if (frame.dataset.src) { frame.src = frame.dataset.src; delete frame.dataset.src; } }
   document.querySelectorAll(".tab-content").forEach((t) => t.classList.add("hidden"));
   document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
   document.getElementById("tab-" + tabId).classList.remove("hidden");
@@ -793,14 +798,14 @@ function showToast(msg, isError = false) {
 
 async function initialize() {
   goTo("welcomeScreen");
-  const savedToken = localStorage.getItem("autozap_token");
+  const savedToken = localStorage.getItem(AUTH_STORAGE_KEY);
   if (!savedToken) return;
   authToken = savedToken;
   try {
     await resumeAccount();
   } catch (error) {
     authToken = null;
-    if (error.status === 401 || error.status === 403) localStorage.removeItem("autozap_token");
+    if (error.status === 401 || error.status === 403) localStorage.removeItem(AUTH_STORAGE_KEY);
     goTo("loginScreen");
     showToast("Entre novamente para continuar seu cadastro ou acessar o painel.", true);
   }

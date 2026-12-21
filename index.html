@@ -2,6 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
+  <meta name="autozap-release" content="20261221-rede-comercial" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rede Comercial AutoZap</title>
   <meta name="description" content="Ganhe dinheiro indicando o AutoZap. Você indica uma loja de celular, ela contrata com seu código, você recebe até 25% da primeira venda direto no PIX.">
@@ -16,66 +17,62 @@
   <meta name="twitter:title" content="Rede Comercial AutoZap — ganhe dinheiro indicando o AutoZap">
   <meta name="twitter:description" content="Você indica uma loja de celular. Se ela contratar usando seu código, você recebe até 25% da primeira venda — direto no seu PIX.">
   <meta name="twitter:image" content="https://representantes.autozap.log.br/banner.png">
-  <link rel="icon" type="image/png" href="favicon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Oswald:wght@700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+
+
+
+  <link rel="stylesheet" href="style.css?v=20261221-rede-comercial" /><link rel="stylesheet" href="redesign.css?v=20261221-rede-comercial" />
 </head>
 <body>
+ <a class="skip-link" href="#hero-title">Pular para o conteúdo</a>
+ <header class="az-header"><a class="brand" href="#" onclick="goTo('welcomeScreen');return false"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span><span class="brand-divider"></span><span class="brand-subtitle">REDE COMERCIAL</span></a><nav aria-label="Menu principal"><a href="#como-funciona" onclick="goTo('welcomeScreen')">O programa</a><a href="#ganhos" onclick="goTo('welcomeScreen')">Seus ganhos</a><a href="#duvidas" onclick="goTo('welcomeScreen')">Dúvidas</a></nav><button class="header-login" onclick="goTo('loginScreen')">Área do representante <span>↗</span></button></header>
+ <div class="page-progress" aria-hidden="true"></div>
 
   <main class="app">
 
     <!-- ══ TELA 1: BOAS-VINDAS ══════════════════════════════════════════ -->
-    <section id="welcomeScreen" class="screen">
-      <div class="hero">
 
-        <div class="logo-hero-wrap">
-          <img src="autozap-logo.png" alt="AutoZap" class="logo-icon-img" />
-          <span class="logo-hero-text">Auto<strong>Zap</strong></span>
-        </div>
+<section id="welcomeScreen" class="screen">
+ <div class="landing-wrap">
+ <section class="az-hero" aria-labelledby="hero-title">
+  <div class="hero-atmosphere" aria-hidden="true"><div class="atmosphere-grid"></div><div class="blue-nebula"></div><div class="hero-grain"></div></div>
+  <div class="hero-copy">
+   <div class="micro-label hero-in"><i></i> REDE COMERCIAL AUTOZAP <span>·</span> FEITO PARA CONECTAR</div>
+   <h1 id="hero-title"><span class="title-line">Sua indicação.</span><span class="title-line">Seu próximo</span><span class="title-line electric">grande ganho.</span></h1>
+   <p class="hero-description hero-in">Você conhece a loja.<br>O AutoZap transforma a operação.<br><strong>E você ganha por fazer essa conexão.</strong></p>
+   <div class="hero-actions hero-in"><button class="az-button primary magnetic" onclick="goTo('registerScreen')">Quero fazer parte <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><button class="az-button text-button" onclick="goTo('loginScreen')">Já sou representante <span>↗</span></button></div>
+   <div class="hero-assurance hero-in"><span><i>✓</i> Adesão gratuita</span><span><i>✓</i> Sem mensalidade</span><span><i>✓</i> Comissão via PIX</span></div>
+  </div>
+  <div class="hero-universe" aria-label="A logo AutoZap conectando lojas, indicações e comissões">
+   <svg class="orbit-lines" viewBox="0 0 650 650" fill="none" aria-hidden="true"><defs><linearGradient id="orbitBlue"><stop stop-color="#1548aa" stop-opacity="0"/><stop offset=".5" stop-color="#208cff"/><stop offset="1" stop-color="#1548aa" stop-opacity="0"/></linearGradient></defs><circle cx="325" cy="325" r="265" stroke="#2b64d0" stroke-opacity=".13"/><circle cx="325" cy="325" r="210" stroke="#2b64d0" stroke-opacity=".23" stroke-dasharray="3 10"/><ellipse class="rotating-orbit" cx="325" cy="325" rx="290" ry="110" stroke="url(#orbitBlue)" transform="rotate(-30 325 325)"/><ellipse cx="325" cy="325" rx="290" ry="110" stroke="url(#orbitBlue)" transform="rotate(38 325 325)"/><path class="signal-line" d="M70 258Q325 20 555 190M120 480Q325 610 560 370" stroke="#1a6bff" stroke-width="1.5" stroke-dasharray="8 24"/><circle class="orbit-dot" cx="555" cy="190" r="5" fill="#52b9ff"/><circle cx="120" cy="480" r="4" fill="#1a6bff"/></svg>
+   <div class="mascot-halo"></div><div class="hero-mascot"><img src="assets/autozap-logo.png" alt="Mascote oficial do AutoZap"></div>
+   <div class="orbit-card card-top"><span class="orbit-icon">↗</span><div><span>CONEXÕES QUE GERAM</span><b>Novas oportunidades</b></div><i class="pulse-dot"></i></div>
+   <div class="orbit-card commission-orbit"><div class="commission-caption"><i class="pulse-dot"></i> SUA PARTE NESSA CONEXÃO</div><div class="commission-number"><span data-count="25">25</span><small>%</small></div><p>de comissão na primeira venda</p><div class="commission-orbit-bottom"><span>Você indica.</span><b>Você ganha. <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></b></div></div>
+   <div class="orbit-card card-bottom"><span class="orbit-icon">⌁</span><div><span>DO CONTATO À CONTRATAÇÃO</span><b>Seu link. Sua indicação.</b></div></div>
+   <span class="universe-coordinate coord-a">AZ.01 / NETWORK</span><span class="universe-coordinate coord-b">CONECTANDO OPORTUNIDADES</span>
+  </div>
+  <a class="scroll-cue" href="#como-funciona"><span class="scroll-track"><i></i></span> A PRÓXIMA CONEXÃO COMEÇA AQUI <span>↓</span></a>
+ </section>
+ <div class="brand-marquee" aria-label="Indique, conecte e cresça com AutoZap"><div class="marquee-track"><span>INDIQUE</span><i>✳</i><span class="outline">CONECTE</span><i>✳</i><span>CRESÇA</span><i>✳</i><span class="outline">AUTOZAP</span><i>✳</i> <span>INDIQUE</span><i>✳</i><span class="outline">CONECTE</span><i>✳</i><span>CRESÇA</span><i>✳</i><span class="outline">AUTOZAP</span><i>✳</i></div></div>
+ <section id="como-funciona" class="az-section journey-section">
+  <div class="section-intro reveal"><div><div class="micro-label"><span>01 /</span> UM MOVIMENTO SIMPLES</div><h2>Uma conexão sua.<br><em>Uma mudança pra loja.</em></h2></div><p>O AutoZap cuida da tecnologia.<br>Você abre a próxima porta.</p></div>
+  <div class="journey-grid">
+   <article class="journey-card reveal"><div class="journey-top"><span class="line-icon">01</span><span>ENTRE PARA A REDE ↗</span></div><div class="journey-visual visual-network"><i></i><i></i><i></i><div class="mini-brand"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span></div></div><h3>O primeiro passo é seu.</h3><p>Cadastre-se, conheça o programa e aprenda a apresentar o AutoZap com a Academia do representante.</p><div class="card-foot">Seu perfil. Seu código. Seu começo.<span>↗</span></div></article>
+   <article class="journey-card reveal"><div class="journey-top"><span class="line-icon">02</span><span>FAÇA A CONEXÃO ↗</span></div><div class="journey-visual visual-link"><span>VOCÊ</span><div class="connection-dots">············</div><span class="store-visual"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M3 9h18l-2-6H5L3 9Zm1 0v12h16V9M9 21v-8h6v8"/></svg>LOJA</span></div><h3>Tem uma loja em mente?</h3><p>Apresente a solução. Cadastre o interessado e compartilhe seu link ou QR Code para vincular a indicação.</p><div class="card-foot">Uma conversa pode abrir portas.<span>↗</span></div></article>
+   <article class="journey-card reveal"><div class="journey-top"><span class="line-icon">03</span><span>ACOMPANHE O RESULTADO ↗</span></div><div class="journey-visual visual-payment"><div class="mini-payment"><span>COMISSÃO POR VENDA</span><b>25<small>%</small></b><span>PRIMEIRA CONTRATAÇÃO</span></div></div><h3>Seu esforço tem retorno.</h3><p>Quando a loja contratar pelo seu código, a comissão da primeira venda aparece no seu painel, após confirmação.</p><div class="card-foot">Tudo na sua área de representante.<span>↗</span></div></article>
+  </div>
+ </section>
+ <section class="az-section product-section" id="autozap"><div class="product-art reveal"><img src="banner.png" alt="Rede de lojas e painel do AutoZap"><div class="product-art-label"><i></i> TECNOLOGIA QUE CONECTA NEGÓCIOS</div></div><div class="product-copy reveal"><div class="micro-label"><span>02 /</span> O PRODUTO QUE VOCÊ INDICA</div><h2>Mais que um sistema.<br><em>Um novo ritmo<br>para a loja.</em></h2><p>Vendas, estoque, atendimento no WhatsApp e emissão de notas fiscais em uma só operação.</p><div class="feature-tags"><span>Vendas</span><span>Estoque</span><span>WhatsApp</span><span>Nota fiscal</span></div><button class="az-button text-button" onclick="goTo('registerScreen')">Quero levar o AutoZap mais longe <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div></section>
+ <section id="ganhos" class="az-section earnings-section"><div class="section-intro reveal"><div><div class="micro-label"><span>03 /</span> CONEXÃO BOA É A QUE RENDE</div><h2>A loja escolhe o plano.<br><em>Você recebe sua parte.</em></h2></div><p>25% sobre o primeiro mês.<br>Sem taxa para começar.</p></div><div class="earning-plans"><article class="earning-plan reveal "><div class="earning-plan-top"><span>PLANO BÁSICO</span><b>25% NA PRIMEIRA VENDA</b></div><h3>A primeira conexão.</h3><div class="plan-monthly">R$ 60<span>/mês para a loja</span></div><div class="plan-commission"><span>SUA COMISSÃO</span><strong>R$ 15<small>,00</small></strong><span>por nova contratação confirmada</span></div><button class="az-button outline-button" onclick="goTo('registerScreen')">Começar a indicar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></article><article class="earning-plan reveal "><div class="earning-plan-top"><span>PLANO PROFISSIONAL</span><b>25% NA PRIMEIRA VENDA</b></div><h3>Um passo além.</h3><div class="plan-monthly">R$ 120<span>/mês para a loja</span></div><div class="plan-commission"><span>SUA COMISSÃO</span><strong>R$ 30<small>,00</small></strong><span>por nova contratação confirmada</span></div><button class="az-button outline-button" onclick="goTo('registerScreen')">Começar a indicar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></article><article class="earning-plan reveal featured-plan"><div class="earning-plan-top"><span>PLANO PREMIUM</span><b>MAIOR COMISSÃO</b></div><h3>Mais possibilidades.</h3><div class="plan-monthly">R$ 220<span>/mês para a loja</span></div><div class="plan-commission"><span>SUA COMISSÃO</span><strong>R$ 55<small>,00</small></strong><span>por nova contratação confirmada</span></div><button class="az-button primary" onclick="goTo('registerScreen')">Começar a indicar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></article></div>
+  <div class="earnings-simulator reveal"><div><span class="micro-label">FAÇA AS CONTAS</span><h3>E se você indicar <span id="simQuantity">10</span> lojas?</h3><p>Escolha um plano e veja o potencial da primeira contratação.</p></div><div class="sim-controls"><label for="simPlan">Plano contratado</label><select id="simPlan"><option value="15">Básico · R$ 60/mês</option><option value="30">Profissional · R$ 120/mês</option><option value="55" selected>Premium · R$ 220/mês</option></select><label class="sim-range-label" for="simCount"><span>Lojas que contratam</span><b id="simCountLabel">10</b></label><input id="simCount" type="range" min="1" max="50" value="10"></div><div class="sim-output"><span>SUA COMISSÃO ESTIMADA</span><strong id="simResult">R$ 550<span>,00</span></strong><small>comissão única · primeira venda</small></div></div><p class="earning-disclaimer">Simulação ilustrativa, sem garantia de renda. Comissões dependem de vendas confirmadas. Não há comissão recorrente nesta regra.</p>
+ </section>
+ <section class="az-section academy-section"><div class="academy-word" aria-hidden="true">ACADEMIA</div><div class="academy-body reveal"><div class="academy-icon"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span></div><div><div class="micro-label">PREPARADO PARA A PRÓXIMA CONVERSA</div><h2>Confiança também<br>se aprende.</h2><p>Abordagem, apresentação, objeções, fechamento e regras do programa. A Academia AutoZap acompanha você do primeiro contato ao próximo passo.</p><button class="az-button primary" onclick="openAcademy()">Explorar a Academia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div><div class="academy-modules"><div><span>01</span>Conheça o AutoZap<b>↗</b></div><div><span>02</span>Abordagem de 30 segundos<b>↗</b></div><div><span>03</span>Responda às objeções<b>↗</b></div><div><span>04</span>Feche sem pressão<b>↗</b></div><div><span>+</span>Guia completo do representante<b>↗</b></div></div></div></section>
+ <section id="duvidas" class="az-section faq-section"><div class="reveal"><div class="micro-label"><span>04 /</span> ANTES DA PRIMEIRA CONEXÃO</div><h2>Sem ponto<br><em>de interrogação.</em></h2></div><div class="faq-items reveal"><details><summary>Preciso investir para participar?<span>+</span></summary><p>Não há taxa de adesão ou mensalidade para participar do programa de representantes apresentado pelo AutoZap.</p></details><details><summary>Como minha indicação é identificada?<span>+</span></summary><p>Seu código é fornecido pela plataforma. Ao cadastrar um interessado no painel, o link e o QR Code ficam vinculados à indicação registrada na plataforma.</p></details><details><summary>Quanto recebo por venda?<span>+</span></summary><p>Você recebe 25% da primeira venda: R$ 15 no Básico, R$ 30 no Profissional e R$ 55 no Premium. A comissão depende da confirmação da contratação.</p></details><details><summary>Como recebo minhas comissões?<span>+</span></summary><p>Cadastre os dados PIX na sua área de representante. A situação de cada comissão é consultada na plataforma.</p></details><details><summary>O que preciso para acessar meu painel?<span>+</span></summary><p>Entre com o e-mail e a senha do seu cadastro. Seu painel consulta indicações, comissões e dados PIX diretamente na plataforma AutoZap. Você precisa de conexão com a internet para usar sua conta.</p></details></div></section>
+ <section class="final-cta reveal"><div class="cta-orb" aria-hidden="true"></div><div class="micro-label">SUA REDE PODE IR MAIS LONGE.</div><h2>O próximo passo<br><span>tem a sua conexão.</span></h2><button class="az-button primary magnetic" onclick="goTo('registerScreen')">Quero ser representante <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p>Sem taxa de adesão. Sem mensalidade. Com AutoZap.</p></section>
+ <footer class="az-footer"><a href="#" onclick="goTo('welcomeScreen');return false" class="brand"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span></a><p>Rede Comercial AutoZap · Representantes</p><span><i></i> Programa de representantes</span><a href="#hero-title" class="back-top" aria-label="Voltar ao topo">↑</a></footer>
+ </div>
+</section>
 
-        <div class="hero-badge">✦ Programa de Representantes</div>
-
-        <h1>Ganhe dinheiro<br>indicando o <em>AutoZap</em></h1>
-        <p class="hero-desc">Você indica uma loja de celular. Se ela contratar usando seu código, você recebe <strong>25% da primeira venda</strong> — direto no seu PIX.</p>
-
-        <div class="plans-table">
-          <div class="plans-header">
-            <span>Plano</span>
-            <span>Valor</span>
-            <span>Sua comissão</span>
-          </div>
-          <div class="plan-row">
-            <span class="plan-name">Básico</span>
-            <span class="plan-price">R$60<small>/mês</small></span>
-            <span class="plan-comm">R$15</span>
-          </div>
-          <div class="plan-row">
-            <span class="plan-name">Profissional</span>
-            <span class="plan-price">R$120<small>/mês</small></span>
-            <span class="plan-comm">R$30</span>
-          </div>
-          <div class="plan-row featured">
-            <span class="plan-name">Premium</span>
-            <span class="plan-price">R$220<small>/mês</small></span>
-            <span class="plan-comm gold">R$55</span>
-          </div>
-        </div>
-
-        <button class="btn-primary" onclick="goTo('registerScreen')">
-          Quero ser representante
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-        </button>
-
-        <button class="btn-secondary" onclick="goTo('loginScreen')">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4"/><polyline points="10 17 15 12 10 7"/><line x1="15" y1="12" x2="3" y2="12"/></svg>
-          Já sou representante — Entrar
-        </button>
-
-        <p class="hero-note">Gratuito · Sem mensalidade · Sem taxa de adesão</p>
-      </div>
-    </section>
 
     <!-- ══ TELA 2: CADASTRO + CONTRATO ══════════════════════════════════ -->
     <section id="registerScreen" class="screen hidden">
@@ -83,7 +80,7 @@
 
         <div class="card-header">
           <div class="logo-inline">
-            <img src="autozap-logo.png" alt="" class="logo-icon-sm" />
+            <img src="assets/autozap-logo.png" alt="" class="logo-icon-sm" />
             <span class="logo-text">Auto<strong>Zap</strong></span>
           </div>
           <span class="step-chip">Passo 1 / 2</span>
@@ -205,7 +202,7 @@
 
         <div class="card-header">
           <div class="logo-inline">
-            <img src="autozap-logo.png" alt="" class="logo-icon-sm" />
+            <img src="assets/autozap-logo.png" alt="" class="logo-icon-sm" />
             <span class="logo-text">Auto<strong>Zap</strong></span>
           </div>
           <div class="training-progress">
@@ -232,7 +229,7 @@
 
         <div class="card-header">
           <div class="logo-inline">
-            <img src="autozap-logo.png" alt="" class="logo-icon-sm" />
+            <img src="assets/autozap-logo.png" alt="" class="logo-icon-sm" />
             <span class="logo-text">Auto<strong>Zap</strong></span>
           </div>
           <span class="badge-active">● Representante Ativo</span>
@@ -367,7 +364,7 @@
         <div id="tab-academia" class="tab-content hidden">
           <iframe
             id="academiaFrame"
-            src="academia_autozap_representantes.html"
+            data-src="academia_autozap_representantes.html" src="about:blank"
             class="academia-frame"
             frameborder="0"
           ></iframe>
@@ -382,7 +379,7 @@
 
         <div class="card-header">
           <div class="logo-inline">
-            <img src="autozap-logo.png" alt="" class="logo-icon-sm" />
+            <img src="assets/autozap-logo.png" alt="" class="logo-icon-sm" />
             <span class="logo-text">Auto<strong>Zap</strong></span>
           </div>
           <span class="step-chip">Área do representante</span>
@@ -413,7 +410,8 @@
 
   </main>
 
-  <script src="vendor/qrcode.min.js"></script>
-  <script src="script.js?v=representatives-review-20261110"></script>
+  <dialog id="academyDialog" aria-label="Academia AutoZap"><button class="academy-close" onclick="document.getElementById('academyDialog').close()" aria-label="Fechar Academia">×</button><iframe id="publicAcademy" title="Academia AutoZap" src="about:blank"></iframe></dialog>
+<script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/qrcode.min.js"></script><script src="config.js?v=20261221-rede-comercial"></script><script src="script.js?v=20261221-rede-comercial"></script><script src="experience.js?v=20261221-rede-comercial"></script>
 </body>
 </html>
