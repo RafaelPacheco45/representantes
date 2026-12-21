@@ -10,7 +10,7 @@ function startExperience() {
     const intro = gsap.timeline({defaults:{ease:'power3.out'}});
     intro.from('.az-header .brand, .az-header nav, .header-login',{y:-15,opacity:0,duration:.75,stagger:.08})
       .from('.hero-copy .micro-label',{opacity:0,y:15,duration:.6},.15)
-      .from('.title-line',{y:65,opacity:0,rotationX:12,duration:1.1,stagger:.12},.25)
+      .from('.title-line',{y:20,duration:.8,stagger:.08},.15)
       .from('.hero-description, .hero-actions, .hero-assurance',{y:18,opacity:0,duration:.8,stagger:.1},.65)
       .from('.orbit-lines, .mascot-halo',{opacity:0,scale:.8,duration:1.6},.3)
       .from('.hero-mascot',{opacity:0,scale:.8,duration:1.4},.4)
