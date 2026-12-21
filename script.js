@@ -182,15 +182,33 @@ function hideAll() {
   document.querySelectorAll(".screen").forEach((el) => el.classList.add("hidden"));
 }
 
-function goTo(screenId) {
+function goTo(screenId, { scroll = true } = {}) {
   document.body.dataset.screen = screenId;
   hideAll();
   document.getElementById(screenId).classList.remove("hidden");
-  window.scrollTo({ top: 0, behavior: "smooth" });
+  if (scroll) window.scrollTo({ top: 0, behavior: "instant" });
   if (screenId === "trainingScreen")  renderTrainingCard();
   if (screenId === "registerScreen")  loadContract();
   if (screenId === "dashboardScreen") renderDashboard();
   window.dispatchEvent(new CustomEvent("autozap:screen", { detail: screenId }));
+}
+
+function goToSection(sectionId) {
+  const section = document.getElementById(sectionId);
+  if (!section) return;
+  const scrollToSection = () => {
+    const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    section.scrollIntoView({ behavior: reduceMotion ? "instant" : "smooth", block: "start" });
+    history.replaceState(null, "", "#" + sectionId);
+  };
+  if (document.getElementById("welcomeScreen").classList.contains("hidden")) {
+    goTo("welcomeScreen", { scroll: false });
+    // The welcome-screen event refreshes ScrollTrigger in the next frame.
+    // Start scrolling after that refresh so it cannot cancel navigation.
+    requestAnimationFrame(scrollToSection);
+  } else {
+    scrollToSection();
+  }
 }
 
 // ─── FOTO ────────────────────────────────────────────────────────────────────

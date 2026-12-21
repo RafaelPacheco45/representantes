@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8" />
-  <meta name="autozap-release" content="20261221-titulo-legivel" />
+  <meta name="autozap-release" content="20261221-navegacao-discord" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rede Comercial AutoZap</title>
   <meta name="description" content="Ganhe dinheiro indicando o AutoZap. Você indica uma loja de celular, ela contrata com seu código, você recebe até 25% da primeira venda direto no PIX.">
@@ -21,11 +21,11 @@
 
 
 
-  <link rel="stylesheet" href="style.css?v=20261221-titulo-legivel" /><link rel="stylesheet" href="redesign.css?v=20261221-titulo-legivel" />
+  <link rel="stylesheet" href="style.css?v=20261221-navegacao-discord" /><link rel="stylesheet" href="redesign.css?v=20261221-navegacao-discord" />
 </head>
 <body>
  <a class="skip-link" href="#hero-title">Pular para o conteúdo</a>
- <header class="az-header"><a class="brand" href="#" onclick="goTo('welcomeScreen');return false"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span><span class="brand-divider"></span><span class="brand-subtitle">REDE COMERCIAL</span></a><nav aria-label="Menu principal"><a href="#como-funciona" onclick="goTo('welcomeScreen')">O programa</a><a href="#ganhos" onclick="goTo('welcomeScreen')">Seus ganhos</a><a href="#duvidas" onclick="goTo('welcomeScreen')">Dúvidas</a></nav><button class="header-login" onclick="goTo('loginScreen')">Área do representante <span>↗</span></button></header>
+ <header class="az-header"><a class="brand" href="#" onclick="goTo('welcomeScreen');return false"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span><span class="brand-divider"></span><span class="brand-subtitle">REDE COMERCIAL</span></a><nav aria-label="Menu principal"><a href="#como-funciona" onclick="goToSection('como-funciona');return false">O programa</a><a href="#ganhos" onclick="goToSection('ganhos');return false">Seus ganhos</a><a href="#duvidas" onclick="goToSection('duvidas');return false">Dúvidas</a></nav><button class="header-login" onclick="goTo('loginScreen')">Área do representante <span>↗</span></button></header>
  <div class="page-progress" aria-hidden="true"></div>
 
   <main class="app">
@@ -69,7 +69,7 @@
  <section class="az-section academy-section"><div class="academy-word" aria-hidden="true">ACADEMIA</div><div class="academy-body reveal"><div class="academy-icon"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span></div><div><div class="micro-label">PREPARADO PARA A PRÓXIMA CONVERSA</div><h2>Confiança também<br>se aprende.</h2><p>Abordagem, apresentação, objeções, fechamento e regras do programa. A Academia AutoZap acompanha você do primeiro contato ao próximo passo.</p><button class="az-button primary" onclick="openAcademy()">Explorar a Academia <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button></div><div class="academy-modules"><div><span>01</span>Conheça o AutoZap<b>↗</b></div><div><span>02</span>Abordagem de 30 segundos<b>↗</b></div><div><span>03</span>Responda às objeções<b>↗</b></div><div><span>04</span>Feche sem pressão<b>↗</b></div><div><span>+</span>Guia completo do representante<b>↗</b></div></div></div></section>
  <section id="duvidas" class="az-section faq-section"><div class="reveal"><div class="micro-label"><span>04 /</span> ANTES DA PRIMEIRA CONEXÃO</div><h2>Sem ponto<br><em>de interrogação.</em></h2></div><div class="faq-items reveal"><details><summary>Preciso investir para participar?<span>+</span></summary><p>Não há taxa de adesão ou mensalidade para participar do programa de representantes apresentado pelo AutoZap.</p></details><details><summary>Como minha indicação é identificada?<span>+</span></summary><p>Seu código é fornecido pela plataforma. Ao cadastrar um interessado no painel, o link e o QR Code ficam vinculados à indicação registrada na plataforma.</p></details><details><summary>Quanto recebo por venda?<span>+</span></summary><p>Você recebe 25% da primeira venda: R$ 15 no Básico, R$ 30 no Profissional e R$ 55 no Premium. A comissão depende da confirmação da contratação.</p></details><details><summary>Como recebo minhas comissões?<span>+</span></summary><p>Cadastre os dados PIX na sua área de representante. A situação de cada comissão é consultada na plataforma.</p></details><details><summary>O que preciso para acessar meu painel?<span>+</span></summary><p>Entre com o e-mail e a senha do seu cadastro. Seu painel consulta indicações, comissões e dados PIX diretamente na plataforma AutoZap. Você precisa de conexão com a internet para usar sua conta.</p></details></div></section>
  <section class="final-cta reveal"><div class="cta-orb" aria-hidden="true"></div><div class="micro-label">SUA REDE PODE IR MAIS LONGE.</div><h2>O próximo passo<br><span>tem a sua conexão.</span></h2><button class="az-button primary magnetic" onclick="goTo('registerScreen')">Quero ser representante <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button><p>Sem taxa de adesão. Sem mensalidade. Com AutoZap.</p></section>
- <footer class="az-footer"><a href="#" onclick="goTo('welcomeScreen');return false" class="brand"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span></a><p>Rede Comercial AutoZap · Representantes</p><span><i></i> Programa de representantes</span><a href="#hero-title" class="back-top" aria-label="Voltar ao topo">↑</a></footer>
+ <footer class="az-footer"><a href="#" onclick="goTo('welcomeScreen');return false" class="brand"><span class="brand-symbol"><img src="assets/autozap-logo.png" alt="Logo AutoZap"></span><span class="brand-type">Auto<b>Zap</b></span></a><p>Rede Comercial AutoZap · Representantes</p><span><i></i> Programa de representantes</span><a class="discord-footer" href="https://discord.autozap.log.br/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5 5 6C3 9 2 13 2 17l5 2 1-2m8-12 3 1c2 3 3 7 3 11l-5 2-1-2M7 7c3-1 7-1 10 0M7 16c3 2 7 2 10 0"/><circle cx="8.5" cy="12" r="1"/><circle cx="15.5" cy="12" r="1"/></svg><span>Comunidade no Discord</span><span aria-hidden="true">↗</span></a><a href="#hero-title" class="back-top" aria-label="Voltar ao topo">↑</a></footer>
  </div>
 </section>
 
@@ -412,6 +412,6 @@
 
   <dialog id="academyDialog" aria-label="Academia AutoZap"><button class="academy-close" onclick="document.getElementById('academyDialog').close()" aria-label="Fechar Academia">×</button><iframe id="publicAcademy" title="Academia AutoZap" src="about:blank"></iframe></dialog>
 <script src="assets/vendor/gsap.min.js"></script><script src="assets/vendor/ScrollTrigger.min.js"></script>
-<script src="assets/qrcode.min.js"></script><script src="config.js?v=20261221-titulo-legivel"></script><script src="script.js?v=20261221-titulo-legivel"></script><script src="experience.js?v=20261221-titulo-legivel"></script>
+<script src="assets/qrcode.min.js"></script><script src="config.js?v=20261221-navegacao-discord"></script><script src="script.js?v=20261221-navegacao-discord"></script><script src="experience.js?v=20261221-navegacao-discord"></script>
 </body>
 </html>
