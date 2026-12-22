@@ -49,8 +49,14 @@ function updateSimulator(){const n=Number(document.getElementById('simCount').va
 document.getElementById('simCount').addEventListener('input',updateSimulator);
 document.getElementById('simPlan').addEventListener('change',updateSimulator);
 
-function openAcademy(){const frame=document.getElementById('publicAcademy');if(frame.getAttribute('src')==='about:blank')frame.src='academia_autozap_representantes.html';document.getElementById('academyDialog').showModal();}
+function openAcademy(){const frame=document.getElementById('publicAcademy');if(frame.getAttribute('src')==='about:blank')frame.src='academia_autozap_representantes.html?v=20261222-academia';document.getElementById('academyDialog').showModal();}
 window.openAcademy=openAcademy;
+const academyDialog=document.getElementById('academyDialog');
+let academyPreviousOverflow='';
+const openAcademyWithScrollLock=openAcademy;
+window.openAcademy=function(){if(academyDialog.open)return;academyPreviousOverflow=document.body.style.overflow;openAcademyWithScrollLock();document.body.style.overflow='hidden';};
+academyDialog.addEventListener('close',()=>{document.body.style.overflow=academyPreviousOverflow;});
+window.addEventListener('message',event=>{const readerOrigin=location.protocol==='file:'?'null':location.origin;if(event.origin===readerOrigin&&event.source===document.getElementById('publicAcademy').contentWindow&&event.data?.type==='autozap:academy-close'&&academyDialog.open)academyDialog.close();});
 
 ['registerScreen','loginScreen','trainingScreen','dashboardScreen'].forEach(id=>{
  const el=document.getElementById(id),bar=document.createElement('div');bar.className='screen-tools';
