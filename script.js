@@ -51,12 +51,21 @@ const api = {
       if (options.body instanceof FormData) {
         delete headers["Content-Type"];
       }
-      response = await fetch(endpoint, {
-        method: options.method || "GET",
-        headers,
-        body: options.body,
-        signal: AbortSignal.timeout(20000),
-      });
+      const method = options.method || "GET";
+      const attempts = method === "GET" || path === "/login" ? 2 : 1;
+      for (let attempt = 0; attempt < attempts; attempt++) {
+        try {
+          response = await fetch(endpoint, {
+            method,
+            headers,
+            body: options.body,
+            signal: AbortSignal.timeout(20000),
+          });
+          break;
+        } catch (error) {
+          if (attempt === attempts - 1) throw error;
+        }
+      }
     } catch (error) {
       throw new ApiError("Não foi possível acessar a plataforma. Confira sua conexão e tente novamente.", 0, null, path);
     }
