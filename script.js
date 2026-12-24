@@ -182,7 +182,25 @@ function hideAll() {
   document.querySelectorAll(".screen").forEach((el) => el.classList.add("hidden"));
 }
 
+function handleAccountButton() {
+  if (!authToken) { goTo("loginScreen"); return; }
+  authToken = null;
+  representative = null;
+  pendingRegistration = null;
+  currentLeadLink = "";
+  currentPixData = null;
+  pendingSignatureName = "";
+  isSigned = false;
+  localStorage.removeItem(AUTH_STORAGE_KEY);
+  localStorage.removeItem("autozap_rep");
+  document.getElementById("loginPassword").value = "";
+  setRegistrationFieldsLocked(false);
+  goTo("loginScreen");
+}
+
 function goTo(screenId, { scroll = true } = {}) {
+  const accountButton = document.getElementById("accountButton");
+  if (accountButton) accountButton.textContent = authToken ? "Sair da conta" : "Área do representante ↗";
   document.body.dataset.screen = screenId;
   hideAll();
   document.getElementById(screenId).classList.remove("hidden");
