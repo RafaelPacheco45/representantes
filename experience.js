@@ -28,7 +28,6 @@ function startExperience() {
     gsap.utils.toArray('.reveal').forEach((element,index) => {
       gsap.from(element,{y:35,opacity:0,duration:.9,ease:'power3.out',delay:element.matches('.journey-card,.earning-plan')?index%3*.08:0,scrollTrigger:{trigger:element,start:'top 94%',once:true}});
     });
-    gsap.fromTo('.product-art img',{scale:1.12},{scale:1,ease:'none',scrollTrigger:{trigger:'.product-art',start:'top bottom',end:'bottom top',scrub:1}});
     const counter={number:0};gsap.to(counter,{number:25,duration:1.5,delay:1.3,ease:'power2.out',onUpdate:()=>document.querySelector('[data-count]').textContent=Math.round(counter.number)});
     const hover = matchMedia('(hover: hover) and (pointer: fine)').matches;
     const cleanups=[];
